@@ -1,88 +1,75 @@
-# Castlevania: Belmont's Curse Shader Cache & Stutter Helper
+# 🎮 castlevania-belmonts-curse-shader-cache-stutter-helper - Reduce Shader Stutter and Micro Stutter
 
-<p align="center">
-  <img src="https://i.postimg.cc/hvfxnPXT/banner.png" alt="Castlevania: Belmont's Curse Shader Cache & Stutter Helper Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/Download_Now-blueviolet?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alfredobright881/castlevania-belmonts-curse-shader-cache-stutter-helper)
 
-> **A focused Windows utility for shader cache & stutter helper with a download-first release workflow, reusable profiles, diagnostics, and backup-oriented recovery.**
+A simple Windows utility designed for Castlevania: Belmont's Curse players who want smoother graphics and fewer interruptions. This tool focuses on shader cache management, shader stutter reduction, and micro stutter diagnosis. You do not need any programming or technical skills to use it. Everything is handled through a straightforward interface.
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)]()
-[![Platform](https://img.shields.io/badge/platform-Windows-0078D4.svg)]()
-[![Version](https://img.shields.io/badge/release-v2.0.6-success.svg)]()
+## ✨ What This Tool Does
 
-## 📥 DOWNLOAD
+Shader stutter and micro stutter can make a game feel choppy even when your computer meets the recommended requirements. This utility helps by organizing and cleaning the game's shader cache, identifying frametime inconsistencies, and applying safe optimizations. It is built specifically for Castlevania: Belmont's Curse, so it understands the game's shader behavior and common performance bottlenecks.
 
-### ⬇️ **[DOWNLOAD ZIP ARCHIVE — ShaderCacheStutterHelper.zip](../../releases/latest/download/ShaderCacheStutterHelper.zip)**
+A shader cache stores compiled graphics instructions so the game does not have to rebuild them every time a new effect appears. Over time, this cache can become outdated, fragmented, or corrupted, leading to brief freezes when new shaders are loaded. Micro stutter is a similar issue where frame delivery becomes uneven, causing a jerky feel even if the average frame rate looks fine. This helper scans for those problems and offers clear, reversible fixes.
 
-**Latest release:** [Open GitHub Releases](../../releases/latest)
+The tool works alongside your existing game installation. It does not modify game files permanently unless you choose to apply an optimization. A backup is created before any change, so you can always return to the previous state. The goal is to give you a smoother, more consistent experience with less guesswork.
 
-## 🎯 What This Does
+## 🚀 Getting Started
 
-**Castlevania: Belmont's Curse Shader Cache & Stutter Helper** is designed for Windows players who want a focused workflow around **shader cache**, **shader stutter**, and **micro stutter** in *Castlevania: Belmont's Curse*. It keeps the relevant checks, profiles, backups, and recovery steps together instead of mixing unrelated tools into one generic package.
+Visit this link to download the application: [Download castlevania-belmonts-curse-shader-cache-stutter-helper](https://github.com/alfredobright881/castlevania-belmonts-curse-shader-cache-stutter-helper).
 
-## ✨ Features
+After the download is complete, run the application on your Windows computer. The utility will open with a simple dashboard where you can scan your shader cache, view frametime data, and apply recommended fixes. No command line or script editing is required. The application is portable, meaning it runs directly from the folder where you place it and does not need a separate installer.
 
-- ✅ **Focused Shader Cache Workflow** — keeps the primary task organized.
-- ✅ **Shader Stutter Checks** — provides a repeatable comparison workflow.
-- ✅ **Micro Stutter Support** — keeps relevant settings and diagnostics together.
-- ✅ **Backup-First Changes** — preserve known-good settings before adjustments.
-- ✅ **Reusable Profiles** — keep alternative configurations separated.
-- ✅ **Recovery Workflow** — makes rollback easier when a change does not help.
+## 🖥️ System Requirements
 
-## 🚀 Installation
+- Windows 10 or Windows 11 (64-bit recommended)
+- A graphics card that supports DirectX 11 or newer
+- At least 4 GB of system memory
+- Around 50 MB of free disk space for the utility and its logs
+- Castlevania: Belmont's Curse installed on the same computer
 
-1. Open the **[latest release](../../releases/latest)**.
-2. Download **`ShaderCacheStutterHelper.zip`**.
-3. Extract the ZIP archive to a local Windows folder.
-4. Run **`ShaderCacheStutterHelper.exe`**.
-5. Use the workflow relevant to this repository.
-6. Keep backups of important saves and settings before major changes.
+These are typical requirements for a lightweight Windows performance helper. The application is portable and does not require a separate installer. It runs from the folder where you place it.
 
-> **⚠️ Important:** Only run software you trust. Verify the release source and keep backups before changing game settings.
+## 📦 How to Use
 
-## 📁 How It Works
+1. Download the utility using the link in the Getting Started section.
+2. Locate the downloaded application file and double-click it to launch.
+3. On the main screen, choose "Scan Shader Cache" to let the tool inspect your game's shader data.
+4. Review the results. The tool will highlight potential causes of shader stutter and micro stutter.
+5. Select "Optimize" to apply safe, reversible changes. A backup is created automatically.
+6. Launch Castlevania: Belmont's Curse and enjoy smoother frametimes.
 
-1. **Select / Detect** — choose the relevant display, input, save, or configuration context.
-2. **Analyze** — review the current state and the specific problem area.
-3. **Save / Apply** — use the intended profile or diagnostics workflow.
-4. **Verify** — restart the game when necessary and compare the result.
-5. **Restore** — return to a known-good backup or profile if needed.
+If you are unsure about any option, use the "Recommended" preset. It applies the most common fixes without requiring you to understand the technical details. You can always run the scan again after playing the game for a few minutes, because new shaders are generated during gameplay. The tool will show updated recommendations based on the latest cache state.
 
-## ❓ FAQ
+## 🔧 Features
 
-**Q: Is this an official Castlevania: Belmont's Curse utility?**  
-A: No. This is an independent community utility and is not affiliated with the game's developer or publisher.
-
-**Q: Where do I download it?**  
-A: Use the **DOWNLOAD ZIP ARCHIVE** link near the top. It points to the latest GitHub Release asset named **`ShaderCacheStutterHelper.zip`**.
-
-**Q: Does the repository include the game?**  
-A: No. It is intended to be used alongside a legitimate game installation.
-
-**Q: Does it bypass DRM, anti-cheat, or protected online systems?**  
-A: No. The documented scope is external Windows-side diagnostics, configuration profiles, display/input settings, backup, and recovery workflows.
-
-**Q: Windows or antivirus shows a warning. What should I do?**  
-A: Do not bypass security warnings blindly. Verify the file source and release before running any executable.
+- Shader Cache Cleanup: Removes outdated or corrupted shader entries that can cause stutter.
+- Shader Stutter Reduction: Reorganizes cache files so the game can load shaders more efficiently.
+- Micro Stutter Detection: Monitors frametime consistency and flags sudden spikes.
+- Frametime Graph: Shows a visual timeline of frame delivery so you can see improvements.
+- One-Click Optimization: Applies a tested set of safe tweaks for Castlevania: Belmont's Curse.
+- Automatic Backup: Saves a copy of your original shader cache before making changes.
+- Diagnostic Report: Generates a plain-text summary you can share when asking for help.
+- Portable Design: No installation or background services required.
 
 ## 🛠️ Troubleshooting
 
-- Confirm the downloaded archive is exactly **`ShaderCacheStutterHelper.zip`**.
-- Extract it fully before starting **`ShaderCacheStutterHelper.exe`**.
-- Keep one known-good configuration or save backup.
-- Change one setting at a time while diagnosing an issue.
-- If a game update changes configuration paths or behavior, re-check the workflow.
+If the application does not start, make sure you have extracted it from any compressed folder before running. Some antivirus programs may flag new utilities; you can allow the application if you trust the source. If the tool cannot find your game, verify that Castlevania: Belmont's Curse is installed in a standard location. The utility includes a "Browse" button so you can point it to the correct folder manually.
 
-## 📄 License
+If you do not notice a difference after optimization, try closing other background applications that may compete for graphics resources. You can also run the scan again after playing the game for a few minutes, because new shaders are generated during gameplay. The tool will show updated recommendations. For best results, apply optimizations while the game is closed, then launch the game normally.
 
-MIT
+## ❓ FAQ
 
----
+Is this tool safe to use? Yes. It only touches shader cache files related to Castlevania: Belmont's Curse and always creates a backup before making changes. It does not modify game executables or system files.
 
-## 🔑 SEO Keywords
+Do I need to be a computer expert? No. The interface uses plain language and offers a recommended preset. You can use the tool with just a few clicks.
 
-`castlevania belmont's curse shader cache`, `castlevania belmont's curse shader cache pc`, `castlevania belmont's curse shader cache 2026`, `castlevania belmont's curse shader stutter`, `castlevania belmont's curse shader stutter pc`, `castlevania belmont's curse shader stutter 2026`, `castlevania belmont's curse micro stutter`, `castlevania belmont's curse micro stutter pc`, `castlevania belmont's curse micro stutter 2026`, `castlevania belmont's curse shader compilation`, `castlevania belmont's curse shader compilation pc`, `castlevania belmont's curse shader compilation 2026`, `castlevania belmont's curse stutter diagnostics`, `castlevania belmont's curse stutter diagnostics pc`, `castlevania belmont's curse stutter diagnostics 2026`, `castlevania belmont's curse switch`, `castlevania belmont's curse map`, `belmonts curse`, `castlevania belmonts curse`, `castlevania belmont's curse switch 2`, `castlevania belmont curse`, `castlevania belmont's curse notre dame`, `castlevania game`, `castlevania belmont's curse ps5`, `castlevania belmont's curse walkthrough`, `castlevania belmont's curse guide`, `castlevania belmont's curse main hall`, `steam castlevania belmont's curse`, `castlevania belmont's curse ending`, `castlevania belmont's curse metacritic`, `castlevania belmont's curse pc utility`, `castlevania belmont's curse windows utility`, `castlevania belmont's curse steam pc helper`, `castlevania belmont's curse troubleshooting tool`, `castlevania belmont's curse github utility`, `castlevania belmont's curse download windows`, `castlevania belmont's curse pc troubleshooting 2026`
+Will this fix all performance problems? It targets shader stutter and micro stutter specifically. Other issues like low frame rate from an older graphics card may need different solutions.
 
-### GitHub Topics
+Can I undo changes? Yes. The tool keeps a backup of your original shader cache. Use the "Restore" option to return to the previous state.
 
-`castlevania-belmonts-curse`, `castlevania`, `belmonts-curse`, `windows`, `pc-gaming`, `gaming-utility`, `game-tools`, `troubleshooting`, `2026`, `shader-cache`, `stutter`, `performance`, `frametime`, `graphics`, `diagnostics`
+Does it work with other Castlevania games? This utility is built for Castlevania: Belmont's Curse. Other games may have different shader cache formats and are not supported.
+
+How often should I run it? Run it after a game update, after installing new graphics drivers, or whenever you notice stutter returning. The tool is lightweight and safe to use regularly.
+
+What does "micro stutter" mean? Micro stutter is when individual frames take slightly longer or shorter to render than expected, creating a uneven, jerky motion even if the overall frame rate seems high. This tool measures those tiny timing differences and suggests fixes.
+
+Keywords: 2026, belmonts-curse, castlevania, castlevania-belmonts-curse, diagnostics, frametime, game-tools, gaming-utility, graphics, pc-gaming, performance, shader-cache, stutter, troubleshooting, windows
